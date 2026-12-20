@@ -1,0 +1,1 @@
+# Ola is stdlib-only (pure Python, RFC 8032 identity included) — nothing to install.
