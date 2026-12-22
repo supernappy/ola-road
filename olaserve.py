@@ -106,7 +106,7 @@ class Handler(BaseHTTPRequestHandler):
                         continue
             return self._send(200, {"records": records})
         counts = {k: len(os.listdir(_dir(k))) for k in KINDS}
-        return self._send(200, {"olaserve": "the road holds no keys "
+        return self._send(200, {"eriserve": "the road holds no keys "
                                 "and signs nothing", **counts})
 
     def do_POST(self):
